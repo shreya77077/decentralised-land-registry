@@ -1,0 +1,11 @@
+node_modules/
+circuits/build/*.ptau
+circuits/build/*.zkey
+circuits/build/*.wtns
+circuits/build/*.r1cs
+circuits/build/*.sym
+circuits/build/kyc_credential_js/
+.env
+cache/
+artifacts/
+typechain-types/
